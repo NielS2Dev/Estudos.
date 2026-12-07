@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>align-items vs align-content</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="comparacao">
+    <section>
+      <h2>1. align-items: center</h2>
+      <p>Cada item centraliza dentro da sua própria linha.</p>
+      <div class="container exemplo-items">
+        <div class="item">1</div>
+        <div class="item alto">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item alto">5</div>
+        <div class="item">6</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. align-content: center</h2>
+      <p>As linhas inteiras se juntam no centro do container.</p>
+      <div class="container exemplo-content">
+        <div class="item">1</div>
+        <div class="item alto">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item alto">5</div>
+        <div class="item">6</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

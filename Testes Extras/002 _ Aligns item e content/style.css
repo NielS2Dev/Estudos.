@@ -1,0 +1,71 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #111827;
+  color: #f9fafb;
+  padding: 24px;
+}
+
+.comparacao {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+p {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  margin-bottom: 12px;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 260px;     /* força a quebra para 2 linhas */
+  height: 360px;    /* altura extra para sobrar espaço vertical */
+  padding: 12px;
+  border: 2px dashed #60a5fa;
+  border-radius: 10px;
+  background: #1f2937;
+}
+
+.item {
+  width: 64px;
+  height: 44px;
+  background: #3b82f6;
+  color: #fff;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+}
+
+/* Item mais alto ajuda a mostrar o alinhamento dentro da linha */
+.item.alto {
+  height: 76px;
+  background: #2563eb;
+}
+
+/* Caso 1: alinha cada item dentro da sua faixa de linha */
+.exemplo-items {
+  align-items: stretch;
+}
+
+/* Caso 2: junta as linhas no meio do container */
+.exemplo-content {
+  align-content: stretch;
+}

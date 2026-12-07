@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exemplo de Âncora</title>
+  <style>
+    /* Faz a descida ser suave em vez de pular seco (opcional) */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Só para criar um espaço grande e você ver a página rolando */
+    .espaco-vazio {
+      height: 1500px;
+      background-color: #f0f0f0;
+    }
+
+    #bloco-destino {
+      background-color: lightblue;
+      padding: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. O BOTÃO (na verdade é um link <a> estilizado ou simples) -->
+  <a href="#destinodois">Apertar para ir lá para baixo</a>
+
+  <div class="espaco-vazio">
+    <p>Role para baixo ou clique no link acima...</p>
+  </div>
+
+  <!-- 2. O DESTINO (tem o mesmo nome do href, mas no atributo "id") -->
+  <div id="bloco-destino">
+    <h2>Você chegou aqui!</h2>
+    <a href="#">Voltar para o topo</a>
+    <div id="destinodois"></div>
+  </div>
+
+</body>
+</html>
