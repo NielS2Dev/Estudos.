@@ -1,0 +1,81 @@
+@charset "UTF-8";
+
+
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 80px 1fr 1fr 1fr 50px;
+    min-height: 100vh;
+    grid-template-areas: 
+    "header header header"
+    "esquerda meio1 direita"
+    "esquerda meio2 direita"
+    "esquerda meio3 direita"
+    "rodape rodape rodape";
+}
+
+.cabecalho{
+    background-color: rgb(127, 197, 21);
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.3rem;
+    grid-area: header;
+
+    display: flex;
+    flex-flow: row nowrap;
+
+    justify-content: space-between;
+}
+
+.cabecalhodireita{
+    display: flex;
+    border: 2px solid black;
+    align-items: center;
+    width: 100px;
+    justify-content: center;
+}
+
+.esquerda{
+    background-color: aqua;
+    grid-area: 2 / 1 / -2 / 2;
+}
+
+.direita{
+    background-color: rgb(196, 92, 92);
+    grid-area: 2 / 3 / 5 / 4 ;
+}
+
+
+.meio{
+    background-color: blueviolet;
+    grid-area: 2 / 2 / 5 / 3;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: space-between;
+    padding: 30px;
+}
+
+footer{
+    grid-area: rodape;
+    background-color: chocolate;
+}
+
+.bloco1{
+    padding: 40px;
+    background-color: rgba(39, 37, 37, 0.726);
+}
+
+.bloco2{
+    padding: 40px;
+    background-color: rgb(48, 141, 110);
+}
+
+.bloco3{
+    padding: 40px;
+    background-color: rgb(255, 217, 0);
+}
