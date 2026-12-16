@@ -1,0 +1,37 @@
+<!-- Ele só cola na tela igual o fixed depois que passamos por ele -->
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Teste Position Sticky</title>
+  <style>
+    body {
+      /* Altura grande para permitir rolar a página */
+      height: 2000px;
+    }
+
+    .sticky {
+      background-color: lightgreen;
+      border: 2px solid green;
+      padding: 15px;
+
+      /* Começa normal, mas "gruda" quando encosta no topo ao rolar */
+      position: sticky;
+      top: 0px; /* Obrigatório definir onde ele vai grudar (ex: 0px do topo) */
+    }
+  </style>
+</head>
+<body>
+
+  <p>Role a página para baixo devagar...</p>
+  <br><br><br><br>
+
+  <!-- Este bloco rola junto com o texto até encostar no topo da tela -->
+  <div class="sticky">Eu sou Sticky! Vou grudar no topo quando você rolar.</div>
+
+  <p>Continue rolando para ver o bloco verde preso lá em cima enquanto o resto do texto passa por baixo dele.</p>
+
+</body>
+</html>

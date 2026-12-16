@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Teste Relative com Texto</title>
+  <style>
+    .relative {
+      width: 150px;
+      height: 150px;
+      background-color: coral;
+      border: 2px solid black;
+
+      /* Ativa o deslocamento */
+      position: relative;
+      top: 50px;   /* Move 50px para baixo (vai sobrepor o texto abaixo) */
+      left: 100px; /* Move 100px para a direita */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Bloco movido -->
+  <div class="relative">Bloco movido</div>
+
+  <!-- Texto na sequência: ele respeita o espaço ORIGINAL do bloco, não o deslocado -->
+  <p>Este texto vem logo na sequência. Note que o bloco passa por cima dele sem empurrá-lo para baixo.</p>
+
+</body>
+</html>

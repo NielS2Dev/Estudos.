@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Teste Position Absolute</title>
+  <style>
+    .absolute {
+      width: 150px;
+      height: 150px;
+      background-color: skyblue;
+      border: 2px solid black;
+
+      /* Sai do fluxo normal da página e flutua livremente */
+      position: absolute;
+      top: 50px;   /* Fica a 50px do topo da tela */
+      left: 100px; /* Fica a 100px da borda esquerda da tela */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Bloco flutuando fora do fluxo -->
+  <div class="absolute">Bloco Absolute</div>
+
+  <!-- Como o bloco saiu do fluxo, este texto sobe direto para o topo da página -->
+  <p>Este texto vem na sequência, mas sobe para o topo como se o bloco nem existisse.</p>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Teste Position Fixed</title>
+  <style>
+    body {
+      /* Altura grande apenas para gerar barra de rolagem */
+      height: 2000px;
+    }
+
+    .fixed {
+      width: 120px;
+      height: 60px;
+      background-color: gold;
+      border: 2px solid black;
+
+      /* Prende o elemento na janela do navegador (viewport) */
+      position: fixed;
+      bottom: 20px; /* Fica a 20px do fundo da tela */
+      right: 20px;  /* Fica a 20px da direita da tela */
+    }
+  </style>
+</head>
+<body>
+
+  <p>Role a página para baixo e observe o bloco amarelo no canto inferior direito.</p>
+
+  <!-- Este bloco não sai do lugar mesmo quando você rola a página -->
+  <div class="fixed">Bloco Fixed</div>
+
+</body>
+</html>

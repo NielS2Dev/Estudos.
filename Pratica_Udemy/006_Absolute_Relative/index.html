@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Teste Relative + Absolute</title>
+  <style>
+    /* A caixa pai serve como "cercado" ou limite */
+    .relative {
+      width: 300px;
+      height: 200px;
+      background-color: lightgray;
+      border: 2px solid black;
+      margin: 40px;
+
+      /* Define que qualquer filho 'absolute' vai se guiar por ESTA caixa */
+      position: relative;
+    }
+
+    /* A caixa filha flutua livremente, mas presa dentro do pai */
+    .absolute {
+      width: 80px;
+      height: 80px;
+      background-color: coral;
+      border: 2px solid black;
+
+      /* As coordenadas abaixo contam a partir das bordas da caixa cinza (e não da tela) */
+      position: absolute;
+      bottom: 10px; /* Fica a 10px do fundo da caixa cinza */
+      right: 10px;  /* Fica a 10px da direita da caixa cinza */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Pai com position: relative -->
+  <div class="relative">
+    Caixa Pai (Relative)
+
+    <!-- Filho com position: absolute -->
+    <div class="absolute">Filho (Absolute)</div>
+  </div>
+
+</body>
+</html>
