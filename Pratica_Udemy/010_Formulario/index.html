@@ -12,15 +12,38 @@
     <!-- 2 - Atributos do Fórmulario -->   
     <form action="register.php" method="POST">
         <div>
-            <label for="">Nome:</label>
-            <input type="text">
+            <label for="camponome">Nome:</label>
+            <input type="text" id="camponome">
         </div>
 
         <!-- 3- Atributo com name -->
          <div>
-            <label for="">Idade:</label>
-            <input type="text" name="age">
+            <label for="campoidade">Idade:</label>
+            <input type="text" name="age" id="campoidade">
          </div>
+
+         <!-- Select -->
+        <div>
+            <label for="job">Selecione sua profissão</label>
+            <select name="job" id="">
+                <option value="programador">Programadores</option>
+                <option value="Devops">DevOps Backend</option>
+                <option value="BackEndFull">Focado em backEnd</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="contract">Você leu todo o contrato?</label>
+            <select name="contract" id="">
+                <option value="sim">Sim</option>
+                <option value="nao" selected>Não</option>
+            </select>
+        </div>
+
+        <!-- Enviar de form -->
+        <input type="submit" value="Enviar">
+
+
     </form>
 </body>
 </html>

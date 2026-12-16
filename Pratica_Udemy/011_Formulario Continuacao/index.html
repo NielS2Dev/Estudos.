@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Formulário HTML 2.0</h2>
+        <!-- Multiplas opções -->
+        <div>
+            <label for="items">Selecione os itens desejados</label>
+            <select name="items" id="" multiple>
+                <option value="babana">Banana</option>
+                <option value="maca">Maça</option>
+                <option value="pera">Pera</option>
+                <option value="melancia">Melância</option>
+            </select>
+        </div>
+        <!-- Enviar de form -->
+
+        <!-- textoarea -->
+        <div>
+            <label for="commet">Escreva a baixo o que você achou do post:</label>
+            <textarea name="commet" id="">
+                 
+            </textarea>
+
+        </div>
+
+        <!-- Fildset e legends -->
+         <div>
+            <fieldset>
+                <legend>Preencha as suas informações</legend>
+                <label for="firstname">Nome:</label>
+                <input type="text" name="firstname">
+                <label for="lastname">Sobrenome:</label>
+                <input type="text" name="lastname">
+            </fieldset>
+         </div>
+
+        <!-- Nova área -->
+        <div>
+            <label for="flavor">Escolha o sabor</label>
+            <input type="text" list="flavors" name="flavor">
+
+            <datalist id="flavors">
+                <option value="Cereja"></option>
+                <option value="Morango"></option>
+                <option value="Abacaxi"></option>
+                <option value="Uva"></option>
+                <option value="Chocolate"></option>
+            </datalist>
+        </div>
+
+        <input type="submit" value="Enviar">
+
+
+    </form>
+</body>
+</html>
