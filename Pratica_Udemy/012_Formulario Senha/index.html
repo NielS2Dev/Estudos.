@@ -17,6 +17,62 @@
             <input type="password" name="password">
          </div>
 
+         <div>
+            <label for="car_model">Escolha o modelo do seu carro:</label>
+            <div class="radio">
+                <input type="radio" value="BMW" name="car_model">
+                <label for="bmw">BMW</label>
+            </div>
+
+            <div class="radio">
+                <input type="radio" value="GOL" name="car_model">
+                <label for="GOL">GOL</label>
+            </div>
+         </div>
+
+         <div>
+            <label for="optional">Opcionais do carro:</label>
+            <div class="radio">
+                <input type="checkbox" name="optional[]" value="big_tires">
+                <label for="big_tires">Pneus Grandes</label>
+            </div>
+            
+            <div class="radio">
+                <input type="checkbox" name="optional[]" id="turbo_engine">
+                <label for="turbo_engine">Motor Turbo</label>
+            </div>
+         </div>
+
+         <!-- data de aniversario -->
+          <div>
+            <label for="aniversio">aniversario</label>
+            <input type="date" name="aniversario" id="">
+          </div>
+
+          <!-- enviar arquivos -->
+           <div>
+            <label for="imagem">Insira a sua imagem</label>
+            <input type="file" name="imagem" id="">
+           </div>
+
+           <!-- salario -->
+            <div>
+                <label for="salario" id="" >Quanto vc ganha no seu emprego atual:</label>
+                <input type="number" name="salario" id="">
+            </div>
+
+            <div>
+                <label for="emai">Digite seu email:</label>
+                <input type="email" name="emai" id="">
+            </div>
+
+            <div>
+                <label for="valor">Digite algum valor</label>
+                <input type="text" name="valor" id="" value="O Meu valor é este 5000">
+            </div>
+
+         <input type="reset" value="Limpar">
+
 
         <input type="submit" value="Enviar">
     </form>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Fórmulario 3.0</h2>
+    <!-- 1 - Fórmulario -->
+    <!-- 2 - Atributos do Fórmulario -->   
+    <form action="register.php" method="POST">
+        <div>
+            <p>Tente mudar o valor</p>
+            <input type="text" disabled value="nao precisa preencher">
+        </div>
+
+        <div>
+            <label for="currentjob">Digite sua profissão</label>
+            <input type="text" name="currentjob" placeholder="No que você está trabalhando agora?">
+        </div>
+
+        <div>
+            <label for="aniversario">Ano nascimento</label>
+            <input type="text" name="aniversario" id="" placeholder="Digite o ano que você nasceu" required>
+        </div>
+
+         
+
+        <input type="reset" value="Limpar">
+
+
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+</html>
