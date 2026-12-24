@@ -3,6 +3,9 @@
 
 // arrays é considerado um objeto no JavaScript
 
+
+// arrays sao utilizados como lista de itens
+// objetos sao utilizados para descrever um item
 const lista = [1, 2, 3, 4, 5];
 
 console.log(lista);
