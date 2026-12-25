@@ -69,3 +69,53 @@ const posts = [
 posts.forEach((post) => {
     console.log(`Exibindo posts: ${post.title}, da categoria: ${post.categoria}`)
 });
+
+const marcas = ["VW", "BMW", "VOLTO", "FIAT"];
+
+
+// includes serve para retornar um booleano
+console.log(marcas.includes("FIAT"));
+console.log(marcas.includes("KIA"));
+
+if (marcas.includes("BMW")){
+    console.log("Há carros da marca BMW!");
+}
+
+
+
+// 17 - Arrayreverse
+
+const reverseTest = [1, 2, 3, 4, 5];
+
+reverseTest.reverse();
+
+console.log(reverseTest);
+
+
+// trim
+
+const trimTest = "      testando    ";
+
+
+console.log(trimTest);
+console.log(trimTest.trim());
+
+console.log(trimTest.length);
+console.log(trimTest.trim().length);
+
+// padstart
+
+
+const testePadStart = "1";
+
+
+// a string vai ter 4 digito e preencher oq falta de 0
+const newNumber = testePadStart.padStart(4, "0");
+
+console.log(testePadStart);
+console.log(newNumber)
+
+
+const testePadEnd = newNumber.padEnd(10, "0");
+console.log(testePadEnd);
+
