@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niel. — Portfólio</title>
+    
+    <!-- Fontes: Plus Jakarta Sans e JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        paper: '#f6f5f2',
+                        surface: '#ffffff',
+                        ink: '#161616',
+                        muted: '#5c5c5c',
+                        line: '#e2e0da',
+                        accent: '#b85a3a',
+                        accentHover: '#9e4a2e',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-paper text-ink font-sans antialiased selection:bg-accent/20 selection:text-ink">
+
+    <!-- Header Fixo e Minimalista -->
+    <header class="fixed top-0 left-0 right-0 z-40 bg-paper/90 backdrop-blur-md border-b border-line transition-colors">
+        <div class="max-w-5xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+            <!-- Logo -->
+            <a href="#inicio" class="text-xl font-bold tracking-tight text-ink hover:text-accent transition-colors">
+                Niel<span class="text-accent">.</span>
+            </a>
+
+            <!-- Navegação Desktop -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-muted">
+                <a href="#inicio" class="hover:text-ink transition-colors">Início</a>
+                <a href="#sobre" class="hover:text-ink transition-colors">Sobre</a>
+                <a href="#projetos" class="hover:text-ink transition-colors">Projetos</a>
+                <a href="#contato" class="px-4 py-2 rounded-full bg-ink text-surface hover:bg-accent transition-colors">Contato</a>
+            </nav>
+
+            <!-- Botão Menu Mobile -->
+            <button id="menu-btn" type="button" aria-label="Abrir menu" class="md:hidden p-2 -mr-2 text-ink hover:text-accent transition-colors">
+                <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/>
+                </svg>
+                <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Overlay / Gaveta Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-line bg-surface">
+            <nav class="flex flex-col px-5 py-4 space-y-1 text-base font-medium">
+                <a href="#inicio" class="mobile-link py-3 px-2 rounded-lg text-ink hover:bg-paper transition-colors">Início</a>
+                <a href="#sobre" class="mobile-link py-3 px-2 rounded-lg text-ink hover:bg-paper transition-colors">Sobre</a>
+                <a href="#projetos" class="mobile-link py-3 px-2 rounded-lg text-ink hover:bg-paper transition-colors">Projetos</a>
+                <a href="#contato" class="mobile-link py-3 px-2 rounded-lg text-accent font-semibold hover:bg-paper transition-colors">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-16">
+        <!-- Seção 1: Hero / Início -->
+        <section id="inicio" class="max-w-5xl mx-auto px-5 sm:px-8 py-16 sm:py-24 lg:py-28">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                
+                <!-- Coluna de Texto -->
+                <div class="lg:col-span-7 space-y-6 reveal opacity-0 translate-y-4 transition-all duration-700 ease-out">
+                    <div class="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-muted bg-surface border border-line px-3 py-1.5 rounded-full">
+                        <span class="w-1.5 h-1.5 rounded-full bg-accent"></span>
+                        <span>Saudação discreta / status</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.1] text-ink">
+                        Aqui entra o seu título principal de destaque.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-muted leading-relaxed max-w-xl">
+                        Aqui vou adicionar uma breve apresentação sobre mim, o que eu faço atualmente, minha área de foco e o tipo de projeto que costumo desenvolver.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-3 pt-2">
+                        <a href="#projetos" class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-ink text-surface text-sm font-medium hover:bg-accent transition-colors">
+                            Ver projetos
+                        </a>
+                        <a href="#contato" class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-surface text-ink border border-line text-sm font-medium hover:border-ink transition-colors">
+                            Falar comigo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Coluna da Moldura (Foto ou Vídeo) -->
+                <div class="lg:col-span-5 reveal opacity-0 translate-y-4 transition-all duration-700 delay-150 ease-out">
+                    <div class="relative aspect-[4/5] sm:aspect-square lg:aspect-[4/5] w-full max-w-md mx-auto bg-surface border border-line rounded-2xl p-3 shadow-sm">
+                        <div class="w-full h-full rounded-xl bg-paper border border-dashed border-line flex flex-col items-center justify-center text-center p-6">
+                            <svg class="w-10 h-10 text-muted/60 mb-3" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"/>
+                            </svg>
+                            <p class="font-mono text-xs text-muted uppercase tracking-wider mb-1">Espaço reservado</p>
+                            <p class="text-sm text-muted max-w-[220px]">
+                                Aqui vou adicionar minha foto de perfil ou um vídeo curto de apresentação.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Divisor -->
+        <div class="max-w-5xl mx-auto px-5 sm:px-8">
+            <div class="h-px bg-line"></div>
+        </div>
+
+        <!-- Seção 2: Sobre / Formação -->
+        <section id="sobre" class="max-w-5xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14">
+                
+                <!-- Biografia -->
+                <div class="lg:col-span-5 space-y-5 reveal opacity-0 translate-y-4 transition-all duration-700 ease-out">
+                    <span class="font-mono text-xs uppercase tracking-wider text-accent">01 / Sobre</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-ink">
+                        Um pouco sobre minha trajetória
+                    </h2>
+                    <div class="space-y-4 text-muted leading-relaxed text-base">
+                        <p>
+                            Aqui vou contar um pouco da minha trajetória, como comecei na área de tecnologia, o que me motiva a construir soluções e como gosto de trabalhar no dia a dia.
+                        </p>
+                        <p>
+                            Neste segundo parágrafo vou adicionar minhas principais habilidades, ferramentas que mais utilizo e objetivos para os próximos passos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Linha do Tempo / Formação -->
+                <div class="lg:col-span-7 space-y-6 reveal opacity-0 translate-y-4 transition-all duration-700 delay-100 ease-out">
+                    <span class="font-mono text-xs uppercase tracking-wider text-muted block">Formação acadêmica & cursos</span>
+                    
+                    <div class="space-y-4">
+                        <!-- Item 1 -->
+                        <div class="bg-surface border border-line rounded-2xl p-6 transition-colors hover:border-ink/30">
+                            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+                                <h3 class="text-lg font-semibold text-ink">Ciência da Computação</h3>
+                                <span class="font-mono text-xs text-muted bg-paper px-2.5 py-1 rounded-full w-fit">20XX — Atual</span>
+                            </div>
+                            <p class="text-sm font-medium text-accent mb-2">UERN — Universidade do Estado do Rio Grande do Norte</p>
+                            <p class="text-sm text-muted leading-relaxed">
+                                Aqui vou descrever rapidamente as disciplinas de destaque, projetos acadêmicos, pesquisas ou atividades de extensão que participei durante a graduação.
+                            </p>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="bg-surface border border-line rounded-2xl p-6 transition-colors hover:border-ink/30">
+                            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+                                <h3 class="text-lg font-semibold text-ink">Nome do Curso / Formação Técnica</h3>
+                                <span class="font-mono text-xs text-muted bg-paper px-2.5 py-1 rounded-full w-fit">20XX — 20XX</span>
+                            </div>
+                            <p class="text-sm font-medium text-accent mb-2">Nome da Instituição ou Plataforma</p>
+                            <p class="text-sm text-muted leading-relaxed">
+                                Aqui vou colocar os detalhes deste curso complementar, certificação ou bootcamp e o que aprendi na prática.
+                            </p>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div class="bg-surface border border-line rounded-2xl p-6 transition-colors hover:border-ink/30">
+                            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2">
+                                <h3 class="text-lg font-semibold text-ink">Outra Certificação / Idioma</h3>
+                                <span class="font-mono text-xs text-muted bg-paper px-2.5 py-1 rounded-full w-fit">20XX</span>
+                            </div>
+                            <p class="text-sm font-medium text-accent mb-2">Instituição / Emissor</p>
+                            <p class="text-sm text-muted leading-relaxed">
+                                Espaço reservado para adicionar um curso adicional, workshop relevante ou nível de idioma.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Divisor -->
+        <div class="max-w-5xl mx-auto px-5 sm:px-8">
+            <div class="h-px bg-line"></div>
+        </div>
+
+        <!-- Seção 3: Projetos -->
+        <section id="projetos" class="max-w-5xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal opacity-0 translate-y-4 transition-all duration-700 ease-out">
+                <div class="space-y-3">
+                    <span class="font-mono text-xs uppercase tracking-wider text-accent">02 / Projetos</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-ink">
+                        Trabalhos selecionados
+                    </h2>
+                </div>
+
+                <!-- Filtros por categoria -->
+                <div class="flex flex-wrap gap-2" id="filter-buttons">
+                    <button type="button" data-filter="todos" class="filter-btn px-4 py-2 rounded-full text-xs font-mono font-medium transition-colors bg-ink text-surface">
+                        Todos
+                    </button>
+                    <button type="button" data-filter="web" class="filter-btn px-4 py-2 rounded-full text-xs font-mono font-medium transition-colors bg-surface text-muted border border-line hover:text-ink hover:border-ink/40">
+                        Web
+                    </button>
+                    <button type="button" data-filter="sistemas" class="filter-btn px-4 py-2 rounded-full text-xs font-mono font-medium transition-colors bg-surface text-muted border border-line hover:text-ink hover:border-ink/40">
+                        Sistemas
+                    </button>
+                    <button type="button" data-filter="outros" class="filter-btn px-4 py-2 rounded-full text-xs font-mono font-medium transition-colors bg-surface text-muted border border-line hover:text-ink hover:border-ink/40">
+                        Outros
+                    </button>
+                </div>
+            </div>
+
+            <!-- Grade de Cards (1 col mobile, 2 tablet, 3 desktop) -->
+            <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Os cards serão renderizados via JavaScript para facilitar manutenção e modal -->
+            </div>
+        </section>
+
+        <!-- Divisor -->
+        <div class="max-w-5xl mx-auto px-5 sm:px-8">
+            <div class="h-px bg-line"></div>
+        </div>
+
+        <!-- Seção 4: Contato -->
+        <section id="contato" class="max-w-5xl mx-auto px-5 sm:px-8 py-16 sm:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14">
+                
+                <!-- Informações Diretas -->
+                <div class="lg:col-span-5 space-y-6 reveal opacity-0 translate-y-4 transition-all duration-700 ease-out">
+                    <span class="font-mono text-xs uppercase tracking-wider text-accent">03 / Contato</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-ink">
+                        Vamos conversar
+                    </h2>
+                    <p class="text-muted leading-relaxed text-base">
+                        Aqui vou deixar uma nota rápida dizendo se estou disponível para projetos, colaborações ou oportunidades de trabalho.
+                    </p>
+
+                    <div class="flex flex-wrap gap-3 pt-2">
+                        <a href="mailto:seuemail@exemplo.com" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface border border-line text-sm font-medium text-ink hover:border-ink transition-colors">
+                            <span>E-mail</span>
+                            <span class="text-muted font-mono text-xs">↗</span>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface border border-line text-sm font-medium text-ink hover:border-ink transition-colors">
+                            <span>GitHub</span>
+                            <span class="text-muted font-mono text-xs">↗</span>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface border border-line text-sm font-medium text-ink hover:border-ink transition-colors">
+                            <span>LinkedIn</span>
+                            <span class="text-muted font-mono text-xs">↗</span>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-surface border border-line text-sm font-medium text-ink hover:border-ink transition-colors">
+                            <span>Instagram</span>
+                            <span class="text-muted font-mono text-xs">↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Formulário Simples -->
+                <div class="lg:col-span-7 reveal opacity-0 translate-y-4 transition-all duration-700 delay-100 ease-out">
+                    <form id="contact-form" class="bg-surface border border-line rounded-2xl p-6 sm:p-8 space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div class="space-y-2">
+                                <label for="nome" class="block font-mono text-xs uppercase tracking-wider text-muted">Nome</label>
+                                <input id="nome" name="nome" type="text" required placeholder="Seu nome"
+                                    class="w-full px-4 py-3 rounded-xl bg-paper border border-line text-sm text-ink placeholder:text-muted/60 focus:outline-none focus:border-ink transition-colors">
+                            </div>
+                            <div class="space-y-2">
+                                <label for="email" class="block font-mono text-xs uppercase tracking-wider text-muted">E-mail</label>
+                                <input id="email" name="email" type="email" required placeholder="voce@exemplo.com"
+                                    class="w-full px-4 py-3 rounded-xl bg-paper border border-line text-sm text-ink placeholder:text-muted/60 focus:outline-none focus:border-ink transition-colors">
+                            </div>
+                        </div>
+
+                        <div class="space-y-2">
+                            <label for="mensagem" class="block font-mono text-xs uppercase tracking-wider text-muted">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Escreva sua mensagem aqui..."
+                                class="w-full px-4 py-3 rounded-xl bg-paper border border-line text-sm text-ink placeholder:text-muted/60 focus:outline-none focus:border-ink transition-colors resize-none"></textarea>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
+                            <button type="submit" class="px-6 py-3 rounded-full bg-ink text-surface text-sm font-medium hover:bg-accent transition-colors w-full sm:w-auto">
+                                Enviar mensagem
+                            </button>
+                            <p id="form-feedback" class="text-sm text-accent font-medium hidden"></p>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé Discreto -->
+    <footer class="border-t border-line py-8">
+        <div class="max-w-5xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-muted">
+            <p>© <span id="year"></span> Niel. Todos os direitos reservados.</p>
+            <p class="font-mono text-xs">Feito para ser simples e direto.</p>
+        </div>
+    </footer>
+
+    <!-- Modal de Detalhes do Projeto -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-ink/50 backdrop-blur-xs opacity-0 transition-opacity duration-200" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div id="modal-panel" class="w-full max-w-2xl max-h-[90vh] overflow-y-auto bg-surface border border-line rounded-2xl shadow-xl transform scale-95 transition-transform duration-200">
+            <!-- Topo do Modal -->
+            <div class="sticky top-0 bg-surface/95 backdrop-blur-sm border-b border-line px-6 py-4 flex items-center justify-between z-10">
+                <span id="modal-category" class="font-mono text-xs uppercase tracking-wider text-accent">Categoria</span>
+                <button id="modal-close" type="button" aria-label="Fechar modal" class="p-2 -mr-2 rounded-lg text-muted hover:text-ink hover:bg-paper transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Conteúdo do Modal -->
+            <div class="p-6 sm:p-8 space-y-6">
+                <!-- Área de print/imagem expandida -->
+                <div id="modal-visual" class="aspect-[16/9] w-full rounded-xl border border-line flex items-center justify-center p-6 text-center bg-paper">
+                    <p class="font-mono text-xs text-muted">Aqui vou adicionar um print, galeria ou GIF demonstrando o projeto.</p>
+                </div>
+
+                <div class="space-y-3">
+                    <h3 id="modal-title" class="text-2xl sm:text-3xl font-bold text-ink tracking-tight">Nome do Projeto</h3>
+                    <div id="modal-tags" class="flex flex-wrap gap-2"></div>
+                </div>
+
+                <div class="space-y-3 text-sm sm:text-base text-muted leading-relaxed">
+                    <p id="modal-desc"></p>
+                    <p>
+                        Neste espaço expandido vou explicar em detalhes como pensei na arquitetura, quais foram os principais desafios técnicos encontrados e o que aprendi durante o desenvolvimento.
+                    </p>
+                </div>
+
+                <div class="pt-4 border-t border-line flex flex-wrap items-center gap-3">
+                    <a id="modal-code-link" href="#" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full bg-ink text-surface text-sm font-medium hover:bg-accent transition-colors">
+                        Ver código
+                    </a>
+                    <button id="modal-close-bottom" type="button" class="px-5 py-2.5 rounded-full bg-paper text-ink border border-line text-sm font-medium hover:border-ink transition-colors">
+                        Fechar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Dados genéricos dos projetos (fácil de editar depois)
+        const projects = [
+            {
+                id: 1,
+                title: 'Nome do Projeto 01',
+                category: 'web',
+                categoryLabel: 'Web',
+                tags: ['HTML', 'CSS', 'JavaScript'],
+                shortDesc: 'Aqui vou explicar o que esse projeto faz, qual problema resolve e as tecnologias usadas.',
+                visualLabel: 'Espaço para print / capa 01',
+                tint: 'from-[#efece6] to-[#e4dfd5]',
+                codeUrl: '#'
+            },
+            {
+                id: 2,
+                title: 'Nome do Projeto 02',
+                category: 'sistemas',
+                categoryLabel: 'Sistemas',
+                tags: ['Python', 'API', 'Banco de Dados'],
+                shortDesc: 'Aqui vou explicar o que esse projeto faz, qual problema resolve e as tecnologias usadas.',
+                visualLabel: 'Espaço para print / capa 02',
+                tint: 'from-[#e9ece9] to-[#dce2dc]',
+                codeUrl: '#'
+            },
+            {
+                id: 3,
+                title: 'Nome do Projeto 03',
+                category: 'web',
+                categoryLabel: 'Web',
+                tags: ['React', 'Tailwind'],
+                shortDesc: 'Aqui vou explicar o que esse projeto faz, qual problema resolve e as tecnologias usadas.',
+                visualLabel: 'Espaço para print / capa 03',
+                tint: 'from-[#f2e8e3] to-[#e7d8d0]',
+                codeUrl: '#'
+            },
+            {
+                id: 4,
+                title: 'Nome do Projeto 04',
+                category: 'outros',
+                categoryLabel: 'Outros',
+                tags: ['Automação', 'CLI'],
+                shortDesc: 'Aqui vou explicar o que esse projeto faz, qual problema resolve e as tecnologias usadas.',
+                visualLabel: 'Espaço para print / capa 04',
+                tint: 'from-[#ecebe7] to-[#e0ded8]',
+                codeUrl: '#'
+            },
+            {
+                id: 5,
+                title: 'Nome do Projeto 05',
+                category: 'sistemas',
+                categoryLabel: 'Sistemas',
+                tags: ['Node.js', 'PostgreSQL'],
+                shortDesc: 'Aqui vou explicar o que esse projeto faz, qual problema resolve e as tecnologias usadas.',
+                visualLabel: 'Espaço para print / capa 05',
+                tint: 'from-[#e7ebec] to-[#d9e0e2]',
+                codeUrl: '#'
+            },
+            {
+                id: 6,
+                title: 'Nome do Projeto 06',
+                category: 'outros',
+                categoryLabel: 'Outros',
+                tags: ['Estudo', 'Protótipo'],
+                shortDesc: 'Aqui vou explicar o que esse projeto faz, qual problema resolve e as tecnologias usadas.',
+                visualLabel: 'Espaço para print / capa 06',
+                tint: 'from-[#f0ece6] to-[#e5dfd6]',
+                codeUrl: '#'
+            }
+        ];
+
+        // Atualiza ano no rodapé
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Menu Mobile
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('icon-open');
+        const iconClose = document.getElementById('icon-close');
+
+        function toggleMenu(forceClose = false) {
+            const isOpen = !mobileMenu.classList.contains('hidden');
+            const shouldClose = forceClose || isOpen;
+
+            if (shouldClose) {
+                mobileMenu.classList.add('hidden');
+                iconOpen.classList.remove('hidden');
+                iconClose.classList.add('hidden');
+            } else {
+                mobileMenu.classList.remove('hidden');
+                iconOpen.classList.add('hidden');
+                iconClose.classList.remove('hidden');
+            }
+        }
+
+        menuBtn.addEventListener('click', () => toggleMenu());
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => toggleMenu(true));
+        });
+
+        // Renderização dos Cards de Projeto
+        const projectsGrid = document.getElementById('projects-grid');
+
+        function renderProjects(filter = 'todos') {
+            const filtered = filter === 'todos' 
+                ? projects 
+                : projects.filter(p => p.category === filter);
+
+            projectsGrid.innerHTML = filtered.map(project => `
+                <article class="group bg-surface border border-line rounded-2xl overflow-hidden flex flex-col transition-all duration-300 hover:border-ink/30 hover:-translate-y-0.5">
+                    <!-- Placeholder Visual -->
+                    <div class="aspect-[16/10] w-full bg-gradient-to-br ${project.tint} border-b border-line flex items-center justify-center p-5 text-center">
+                        <span class="font-mono text-[11px] uppercase tracking-wider text-muted/80 bg-surface/70 px-3 py-1.5 rounded-full border border-line/60">
+                            ${project.visualLabel}
+                        </span>
+                    </div>
+
+                    <!-- Conteúdo -->
+                    <div class="p-6 flex flex-col flex-1">
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="font-mono text-[11px] uppercase tracking-wider text-accent">${project.categoryLabel}</span>
+                        </div>
+
+                        <h3 class="text-lg font-semibold text-ink mb-2 group-hover:text-accent transition-colors">
+                            ${project.title}
+                        </h3>
+
+                        <p class="text-sm text-muted leading-relaxed mb-5 flex-1">
+                            ${project.shortDesc}
+                        </p>
+
+                        <!-- Tags -->
+                        <div class="flex flex-wrap gap-1.5 mb-5">
+                            ${project.tags.map(tag => `
+                                <span class="font-mono text-[11px] text-muted bg-paper border border-line px-2 py-0.5 rounded-md">${tag}</span>
+                            `).join('')}
+                        </div>
+
+                        <!-- Ações -->
+                        <div class="flex items-center justify-between pt-4 border-t border-line text-sm font-medium">
+                            <a href="${project.codeUrl}" target="_blank" rel="noopener noreferrer" class="text-muted hover:text-ink transition-colors">
+                                Ver código ↗
+                            </a>
+                            <button type="button" onclick="openModal(${project.id})" class="text-ink hover:text-accent transition-colors">
+                                Detalhes →
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        // Filtros
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-ink', 'text-surface');
+                    b.classList.add('bg-surface', 'text-muted', 'border', 'border-line');
+                });
+                btn.classList.remove('bg-surface', 'text-muted', 'border', 'border-line');
+                btn.classList.add('bg-ink', 'text-surface');
+
+                renderProjects(btn.dataset.filter);
+            });
+        });
+
+        // Render inicial
+        renderProjects('todos');
+
+        // Modal de Detalhes
+        const modal = document.getElementById('project-modal');
+        const modalPanel = document.getElementById('modal-panel');
+        const modalClose = document.getElementById('modal-close');
+        const modalCloseBottom = document.getElementById('modal-close-bottom');
+
+        window.openModal = function(id) {
+            const project = projects.find(p => p.id === id);
+            if (!project) return;
+
+            document.getElementById('modal-category').textContent = project.categoryLabel;
+            document.getElementById('modal-title').textContent = project.title;
+            document.getElementById('modal-desc').textContent = project.shortDesc;
+            document.getElementById('modal-code-link').href = project.codeUrl;
+
+            const modalTags = document.getElementById('modal-tags');
+            modalTags.innerHTML = project.tags.map(tag => `
+                <span class="font-mono text-xs text-muted bg-paper border border-line px-2.5 py-1 rounded-md">${tag}</span>
+            `).join('');
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+
+            requestAnimationFrame(() => {
+                modal.classList.remove('opacity-0');
+                modalPanel.classList.remove('scale-95');
+            });
+        };
+
+        function closeModal() {
+            modal.classList.add('opacity-0');
+            modalPanel.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.style.overflow = '';
+            }, 200);
+        }
+
+        modalClose.addEventListener('click', closeModal);
+        modalCloseBottom.addEventListener('click', closeModal);
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+        });
+
+        // Formulário de contato (feedback visual simulado)
+        const contactForm = document.getElementById('contact-form');
+        const formFeedback = document.getElementById('form-feedback');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            formFeedback.textContent = 'Mensagem registrada (simulação sem backend).';
+            formFeedback.classList.remove('hidden');
+            contactForm.reset();
+
+            setTimeout(() => {
+                formFeedback.classList.add('hidden');
+            }, 4500);
+        });
+
+        // Animações sutis ao rolar a página (IntersectionObserver)
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.remove('opacity-0', 'translate-y-4');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
