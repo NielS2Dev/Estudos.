@@ -190,3 +190,70 @@ const boeing = new Aviao("Boeing", 10);
 console.log(boeing);
 
 console.log(boeing[asas]);
+
+
+// getter e setters
+
+
+class Post{
+    constructor(titulo, descricao, tags){
+        this.titulo = titulo;
+        this.descricao = descricao;
+        this.tags = tags;
+    }
+
+    get exibirTitulo(){
+        return `Você está lendo ${this.titulo}`;
+    }
+
+    set adicionarTags(tags){
+        const tagsArrays = tags.split(", ");
+        this.tags = tagsArrays;
+    }
+}
+
+const myPost = new Post("Algum post", "É UM post sobre programação");
+
+console.log(myPost);
+
+console.log(myPost.exibirTitulo);
+
+myPost.adicionarTags = "programação, javascript, JS";
+
+console.log(myPost)
+
+
+// herança
+
+class Mamifero{
+    constructor(patas){
+        this.patas = patas;
+    }
+}
+
+class Lobo extends Mamifero{
+    constructor(patas, nome){
+        super(patas, patas);
+        // estou enviando o valor aptas para alterar a propriedade patas na classe pai
+        this.nome = nome;
+    }
+}
+
+const shark = new Lobo(4, "shark");
+
+console.log(shark);
+
+// operador instanceof
+// ele verifica o objeto é pai de outro para ter certeza de sua ancestralidade
+
+// 15 - Instaceof
+
+console.log(shark instanceof Lobo);
+
+console.log(Lobo instanceof Mamifero);
+
+
+// aqui estou verificando de objeto para class, sabemos que a class lobo herdou de mamifero
+console.log(new Lobo(4, "teste") instanceof Mamifero);
+
+console.log(new Post("a", "b") instanceof Cachorro);
